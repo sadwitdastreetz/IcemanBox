@@ -1,0 +1,18 @@
+[package]
+name = "freezebox-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Core policy assembly and execution boundary for Freezebox."
+
+[dependencies]
+anyhow.workspace = true
+freezebox-network-proxy.workspace = true
+freezebox-protocol.workspace = true
+freezebox-windows.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

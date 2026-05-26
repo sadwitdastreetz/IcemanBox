@@ -1,0 +1,33 @@
+[workspace]
+members = [
+    "crates/freezebox",
+    "crates/freezebox-core",
+    "crates/freezebox-network-proxy",
+    "crates/freezebox-protocol",
+    "crates/freezebox-windows",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+repository = "https://github.com/freezebox/freezebox"
+homepage = "https://github.com/freezebox/freezebox"
+description = "Windows-first agent sandbox runtime with filesystem, network, and secret controls."
+keywords = ["security", "sandbox", "windows", "agents", "process-isolation"]
+categories = ["command-line-utilities", "os"]
+
+[workspace.dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+thiserror = "2"
+which = "8"
+
+freezebox-core = { path = "crates/freezebox-core", version = "0.1.0" }
+freezebox-network-proxy = { path = "crates/freezebox-network-proxy", version = "0.1.0" }
+freezebox-protocol = { path = "crates/freezebox-protocol", version = "0.1.0" }
+freezebox-windows = { path = "crates/freezebox-windows", version = "0.1.0" }

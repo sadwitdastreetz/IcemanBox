@@ -1,0 +1,12 @@
+[package]
+name = "freezebox-windows"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Windows backend boundary for Freezebox."
+
+[dependencies]
+freezebox-protocol.workspace = true
+serde.workspace = true
+

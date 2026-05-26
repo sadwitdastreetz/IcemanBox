@@ -1,0 +1,15 @@
+[package]
+name = "freezebox"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "CLI for the Freezebox Windows-first agent sandbox."
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+freezebox-core.workspace = true
+freezebox-protocol.workspace = true
+freezebox-windows.workspace = true
+serde_json.workspace = true
